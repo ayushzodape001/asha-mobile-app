@@ -1,0 +1,15 @@
+{
+  "hello": "Hello",
+  "welcome": "Welcome to ASHA App",
+  "language": "Language",
+  "switch_language": "Switch Language",
+  "login": "Login",
+  "register": "Register",
+  "home": "Home",
+  "profile": "Profile",
+  "settings": "Settings",
+  "patients": "Patients",
+  "visits": "Visits",
+  "medicines": "Medicines",
+  "reports": "Reports"
+}
