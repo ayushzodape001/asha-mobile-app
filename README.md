@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌿 ASHA Mobile App
+# 🌿 ASHA SAKHI
 
 [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
 [![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev/)
@@ -22,7 +22,7 @@
 
 | Role | Name | GitHub |
 |------|------|--------|
-| 👑 **Team Lead** | **Ayush Zodape** | [@ayushzodape001](https://github.com/ayushzodape001) |
+| **Team Lead** | **Ayush Zodape** | [@ayushzodape001](https://github.com/ayushzodape001) |
 | 💻 Developer | Divyanshu Patil | - |
 | 💻 Developer | Rajashri More | - |
 | 💻 Developer | Shruti Pagariya | - |
@@ -35,7 +35,7 @@
 
 ## 📋 Overview
 
-The ASHA Mobile App is a comprehensive digital solution designed to support Accredited Social Health Activists (ASHA) workers in their vital role of bridging the gap between rural communities and healthcare services. This app provides offline-first functionality, multilingual support, and seamless data synchronization to ensure continuous operation even in areas with limited connectivity.
+**ASHA Sakhi** is a comprehensive digital solution designed to support Accredited Social Health Activists (ASHA) workers in their vital role of bridging the gap between rural communities and healthcare services. This app provides offline-first functionality, multilingual support, and seamless data synchronization to ensure continuous operation even in areas with limited connectivity.
 
 ## ✨ Features
 
@@ -94,7 +94,7 @@ The ASHA Mobile App is a comprehensive digital solution designed to support Accr
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/asha-mobile-app.git
+   git clone https://github.com/ayushzodape001/asha-mobile-app.git
    cd asha-mobile-app
    ```
 
