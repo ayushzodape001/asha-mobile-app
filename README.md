@@ -22,7 +22,7 @@
 
 | Role | Name | GitHub |
 |------|------|--------|
-| **Team Lead** | **Ayush Zodape** | [@ayushzodape001](https://github.com/ayushzodape001) |
+|   **Team Lead** | **Ayush Zodape** | [@ayushzodape001](https://github.com/ayushzodape001) |
 | 💻 Developer | Divyanshu Patil | - |
 | 💻 Developer | Rajashri More | - |
 | 💻 Developer | Shruti Pagariya | - |
