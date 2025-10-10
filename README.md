@@ -1,3 +1,5 @@
+<div align="center">
+
 # 🌿 ASHA Mobile App
 
 [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
@@ -5,7 +7,31 @@
 [![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
 [![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://sqlite.org/)
 
-> Empowering ASHA workers with technology for better healthcare delivery in rural India
+[![SIH 2025](https://img.shields.io/badge/SIH_2025-Problem_Statement_SIH25219-orange?style=for-the-badge)](https://sih.gov.in/)
+[![Team](https://img.shields.io/badge/Team-Code_Crew-blueviolet?style=for-the-badge&logo=github)](https://github.com/ayushzodape001/asha-mobile-app)
+
+### 💫 Empowering ASHA workers with technology for better healthcare delivery in rural India
+
+</div>
+
+---
+
+## 👥 Team Code Crew
+
+<div align="center">
+
+| Role | Name | GitHub |
+|------|------|--------|
+| 👑 **Team Lead** | **Ayush Zodape** | [@ayushzodape001](https://github.com/ayushzodape001) |
+| 💻 Developer | Divyanshu Patil | - |
+| 💻 Developer | Rajashri More | - |
+| 💻 Developer | Shruti Pagariya | - |
+| 💻 Developer | Yash Wagh | - |
+| 💻 Developer | Snehal Sonawane | - |
+
+**Smart India Hackathon 2025 | Problem Statement: SIH25219**
+
+</div>
 
 ## 📋 Overview
 
@@ -150,23 +176,63 @@ We welcome contributions! Please follow these steps:
 - Update documentation
 - Ensure offline functionality works
 
+## 🏆 Smart India Hackathon 2025
+
+<div align="center">
+
+**Problem Statement ID: SIH25219**
+
+This project is our submission for the Smart India Hackathon 2025, addressing the challenge of digitizing and empowering ASHA workers in rural India through innovative technology solutions.
+
+### 🎯 Hackathon Goals
+- ✅ Offline-first mobile application
+- ✅ Multilingual support for rural users
+- ✅ Smart scheduling and task management
+- ✅ Real-time medicine inventory tracking
+- ✅ OCR-based identity verification
+
+</div>
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 
-- Ministry of Health & Family Welfare, Government of India
-- National Health Mission
-- Flutter Community
-- All ASHA workers serving rural India
+<div align="center">
 
-## 📞 Support
+**Special Thanks To:**
 
-For support or questions:
-- Create an issue on GitHub
-- Contact: [your-email@example.com]
+🏛️ **Smart India Hackathon 2025** | Ministry of Education, Government of India  
+🏥 **Ministry of Health & Family Welfare** | Government of India  
+🌟 **National Health Mission** | Supporting ASHA Workers  
+💙 **Flutter Community** | Amazing Open Source Tools  
+❤️ **All ASHA Workers** | True Heroes of Rural Healthcare  
+
+</div>
+
+## 📞 Support & Contact
+
+<div align="center">
+
+For queries, support, or collaboration:
+
+📧 **Email**: [ayushzodape001@gmail.com](mailto:ayushzodape001@gmail.com)  
+🐛 **Issues**: [GitHub Issues](https://github.com/ayushzodape001/asha-mobile-app/issues)  
+💬 **Discussions**: [GitHub Discussions](https://github.com/ayushzodape001/asha-mobile-app/discussions)  
+
+</div>
 
 ---
 
-**Made with ❤️ for India's healthcare heroes**
+<div align="center">
+
+### 💝 Made with Love for India's Healthcare Heroes
+
+**Team Code Crew** | Smart India Hackathon 2025  
+*Innovating for a Healthier India* 🇮🇳
+
+[![Star this repo](https://img.shields.io/github/stars/ayushzodape001/asha-mobile-app?style=social)](https://github.com/ayushzodape001/asha-mobile-app)
+[![Follow @ayushzodape001](https://img.shields.io/github/followers/ayushzodape001?style=social)](https://github.com/ayushzodape001)
+
+</div>
